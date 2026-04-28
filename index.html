@@ -1,0 +1,1030 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Complete Property Cleaners — Tucson, AZ</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700;9..144,800;9..144,900&family=Manrope:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --navy:#0B1E3F;
+    --navy-2:#0E2649;
+    --ink:#0A0E1A;
+    --paper:#FAF7F1;
+    --paper-2:#F4EFE5;
+    --line:rgba(11,30,63,.12);
+    --gold:#D4A24C;
+    --gold-bright:#E8B863;
+    --gold-deep:#A87826;
+    --muted:#6A7280;
+    --green:#2F7D5B;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{
+    font-family:'Manrope',system-ui,sans-serif;
+    background:var(--paper);
+    color:var(--ink);
+    -webkit-font-smoothing:antialiased;
+    line-height:1.55;
+    overflow-x:hidden;
+  }
+  img{max-width:100%;display:block}
+  a{color:inherit;text-decoration:none}
+  button{font:inherit;cursor:pointer;border:0;background:none;color:inherit}
+
+  /* ─── Type ─── */
+  .display{font-family:'Fraunces',serif;font-weight:600;letter-spacing:-.02em;line-height:1.02;font-variation-settings:"opsz" 144,"SOFT" 50}
+  .eyebrow{font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:var(--muted)}
+  .eyebrow .dot{display:inline-block;width:6px;height:6px;border-radius:999px;background:var(--gold);margin-right:8px;transform:translateY(-1px)}
+
+  /* ─── Layout helpers ─── */
+  .wrap{max-width:1280px;margin:0 auto;padding:0 28px}
+  @media (max-width:640px){.wrap{padding:0 20px}}
+
+  /* ─── Top utility bar ─── */
+  .util{
+    background:var(--ink);color:#E9E4D6;
+    font-size:13px;
+  }
+  .util-inner{display:flex;justify-content:space-between;align-items:center;height:38px;gap:16px}
+  .util-left,.util-right{display:flex;gap:18px;align-items:center;flex-wrap:wrap}
+  .util .pip{width:6px;height:6px;background:#3FCC8E;border-radius:999px;display:inline-block;box-shadow:0 0 0 4px rgba(63,204,142,.18);animation:pulse 2s infinite}
+  @keyframes pulse{50%{box-shadow:0 0 0 8px rgba(63,204,142,0)}}
+  @media (max-width:760px){.util-right{display:none}}
+
+  /* ─── Nav ─── */
+  nav.top{
+    position:sticky;top:0;z-index:50;
+    background:rgba(250,247,241,.86);
+    backdrop-filter:saturate(140%) blur(14px);
+    -webkit-backdrop-filter:saturate(140%) blur(14px);
+    border-bottom:1px solid var(--line);
+  }
+  .nav-inner{display:flex;align-items:center;justify-content:space-between;height:74px;gap:20px}
+  .brand{display:flex;align-items:center;gap:12px}
+  .brand-mark{
+    width:42px;height:42px;border-radius:10px;
+    background:var(--navy);color:var(--gold);
+    display:grid;place-items:center;
+    font-family:'Fraunces',serif;font-weight:700;font-size:20px;
+    box-shadow:inset 0 0 0 1px rgba(255,255,255,.05);
+  }
+  .brand-name{font-family:'Fraunces',serif;font-weight:600;font-size:17px;line-height:1.05}
+  .brand-name small{display:block;font-family:'JetBrains Mono',monospace;font-weight:400;font-size:10px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);margin-top:2px}
+  .nav-links{display:flex;gap:30px;align-items:center}
+  .nav-links a{font-size:14px;font-weight:500;color:#1B2A45;position:relative;padding:6px 0}
+  .nav-links a::after{content:"";position:absolute;left:0;right:0;bottom:0;height:2px;background:var(--gold);transform:scaleX(0);transform-origin:left;transition:transform .25s}
+  .nav-links a:hover::after{transform:scaleX(1)}
+  .nav-cta{
+    display:inline-flex;align-items:center;gap:10px;
+    background:var(--navy);color:var(--paper);
+    padding:11px 18px;border-radius:999px;font-weight:600;font-size:14px;
+    transition:transform .2s,background .2s;
+  }
+  .nav-cta:hover{background:var(--ink);transform:translateY(-1px)}
+  .nav-cta svg{width:14px;height:14px}
+  @media (max-width:880px){.nav-links{display:none}}
+
+  /* ─── Buttons ─── */
+  .btn{
+    display:inline-flex;align-items:center;gap:10px;
+    padding:16px 26px;border-radius:999px;font-weight:600;font-size:15px;
+    transition:transform .2s,box-shadow .2s,background .2s,color .2s;
+    white-space:nowrap;
+  }
+  .btn-primary{background:var(--gold);color:var(--ink);box-shadow:0 10px 30px -12px rgba(212,162,76,.55)}
+  .btn-primary:hover{transform:translateY(-2px);background:var(--gold-bright);box-shadow:0 16px 36px -12px rgba(212,162,76,.7)}
+  .btn-ghost{background:transparent;color:var(--paper);box-shadow:inset 0 0 0 1.5px rgba(250,247,241,.35)}
+  .btn-ghost:hover{background:rgba(250,247,241,.08);box-shadow:inset 0 0 0 1.5px rgba(250,247,241,.7)}
+  .btn-dark{background:var(--navy);color:var(--paper)}
+  .btn-dark:hover{background:var(--ink);transform:translateY(-2px)}
+  .btn svg{width:16px;height:16px}
+
+  /* ─── HERO ─── */
+  .hero{
+    position:relative;
+    background:var(--navy);
+    color:var(--paper);
+    overflow:hidden;
+    isolation:isolate;
+  }
+  .hero::before{
+    content:"";position:absolute;inset:0;
+    background:
+      radial-gradient(1100px 600px at 85% -10%, rgba(212,162,76,.18), transparent 60%),
+      radial-gradient(800px 500px at -5% 110%, rgba(212,162,76,.08), transparent 60%);
+    pointer-events:none;
+  }
+  .hero::after{
+    content:"";position:absolute;inset:0;
+    background-image:linear-gradient(rgba(255,255,255,.025) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.025) 1px,transparent 1px);
+    background-size:60px 60px;
+    mask-image:radial-gradient(ellipse at center,black 30%,transparent 75%);
+    -webkit-mask-image:radial-gradient(ellipse at center,black 30%,transparent 75%);
+    pointer-events:none;
+  }
+  .hero-grid{
+    display:grid;grid-template-columns:1.1fr .9fr;gap:60px;
+    align-items:center;
+    padding:80px 0 100px;
+    position:relative;z-index:1;
+  }
+  @media (max-width:1000px){.hero-grid{grid-template-columns:1fr;gap:40px;padding:60px 0 70px}}
+
+  .hero h1{
+    font-family:'Fraunces',serif;font-weight:600;
+    font-size:clamp(44px,7.2vw,92px);
+    line-height:.98;letter-spacing:-.025em;
+    font-variation-settings:"opsz" 144,"SOFT" 30;
+  }
+  .hero h1 em{
+    font-style:italic;font-weight:400;color:var(--gold-bright);
+    font-variation-settings:"opsz" 144,"SOFT" 100;
+  }
+  .hero-sub{
+    margin-top:26px;font-size:18px;line-height:1.55;color:#D9D2BF;
+    max-width:540px;
+  }
+  .hero-eyebrow{margin-bottom:22px;color:#C9C2AF}
+  .hero-eyebrow .dot{background:var(--gold-bright)}
+
+  .hero-ctas{display:flex;gap:14px;margin-top:38px;flex-wrap:wrap}
+
+  .hero-stats{
+    display:flex;gap:36px;margin-top:48px;padding-top:32px;
+    border-top:1px solid rgba(250,247,241,.14);
+    flex-wrap:wrap;
+  }
+  .stat .num{font-family:'Fraunces',serif;font-size:34px;font-weight:600;color:var(--paper);line-height:1}
+  .stat .num span{color:var(--gold-bright)}
+  .stat .lbl{font-family:'JetBrains Mono',monospace;font-size:10px;letter-spacing:.16em;text-transform:uppercase;color:#A9A28C;margin-top:8px}
+
+  /* Hero photo collage */
+  .hero-photo{
+    position:relative;height:560px;
+  }
+  @media (max-width:1000px){.hero-photo{height:440px}}
+  @media (max-width:560px){.hero-photo{height:360px}}
+
+  .hp-card{
+    position:absolute;border-radius:18px;overflow:hidden;
+    box-shadow:0 30px 60px -25px rgba(0,0,0,.6),0 0 0 1px rgba(255,255,255,.08);
+  }
+  .hp-card img{width:100%;height:100%;object-fit:cover}
+  .hp-1{top:0;right:0;width:68%;height:54%}
+  .hp-2{bottom:0;left:0;width:56%;height:52%}
+  .hp-2 img{object-position:center 40%}
+  .hp-3{
+    top:58%;right:0;width:40%;height:34%;
+    background:var(--paper);color:var(--ink);
+    padding:18px 20px;display:flex;flex-direction:column;justify-content:space-between;
+  }
+  .hp-3 .stars{color:var(--gold);font-size:14px;letter-spacing:2px}
+  .hp-3 .review{font-family:'Fraunces',serif;font-size:14px;line-height:1.3;font-weight:500}
+  .hp-3 .who{font-family:'JetBrains Mono',monospace;font-size:10px;color:var(--muted);text-transform:uppercase;letter-spacing:.1em}
+
+  .hero-tape{
+    position:absolute;left:0;right:0;bottom:0;
+    background:var(--gold);color:var(--ink);
+    overflow:hidden;
+    border-top:1px solid rgba(0,0,0,.2);
+  }
+  .tape-track{
+    display:flex;gap:48px;padding:14px 0;white-space:nowrap;
+    animation:slide 40s linear infinite;
+    font-family:'JetBrains Mono',monospace;font-size:12px;letter-spacing:.16em;text-transform:uppercase;font-weight:500;
+  }
+  .tape-track span{display:inline-flex;align-items:center;gap:48px}
+  .tape-track .star::before{content:"★";color:var(--ink);margin-right:8px}
+  @keyframes slide{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+
+  /* ─── Generic section ─── */
+  section{padding:110px 0;position:relative}
+  @media (max-width:760px){section{padding:80px 0}}
+  .sec-head{display:flex;align-items:flex-end;justify-content:space-between;gap:40px;margin-bottom:60px;flex-wrap:wrap}
+  .sec-head h2{font-size:clamp(36px,4.6vw,60px)}
+  .sec-head h2 em{font-style:italic;font-weight:400;color:var(--gold-deep);font-variation-settings:"opsz" 144,"SOFT" 100}
+  .sec-head .lead{max-width:420px;color:var(--muted);font-size:16px}
+
+  /* ─── Services ─── */
+  #services{background:var(--paper)}
+  .svc-grid{display:grid;grid-template-columns:repeat(12,1fr);gap:18px}
+  .svc{
+    grid-column:span 4;
+    background:#fff;border-radius:18px;padding:28px;
+    border:1px solid var(--line);
+    transition:transform .3s,box-shadow .3s,border-color .3s;
+    position:relative;overflow:hidden;
+    min-height:220px;display:flex;flex-direction:column;justify-content:space-between;
+  }
+  .svc:hover{transform:translateY(-4px);box-shadow:0 30px 60px -30px rgba(11,30,63,.25);border-color:transparent}
+  .svc-icon{
+    width:48px;height:48px;border-radius:12px;
+    background:var(--paper-2);color:var(--navy);
+    display:grid;place-items:center;
+    margin-bottom:18px;
+    transition:background .3s,color .3s;
+  }
+  .svc:hover .svc-icon{background:var(--navy);color:var(--gold-bright)}
+  .svc-icon svg{width:22px;height:22px;stroke-width:1.6}
+  .svc h3{font-family:'Fraunces',serif;font-weight:600;font-size:22px;letter-spacing:-.01em;margin-bottom:8px}
+  .svc p{font-size:14.5px;color:var(--muted);line-height:1.5}
+  .svc .num{
+    position:absolute;top:22px;right:24px;
+    font-family:'JetBrains Mono',monospace;font-size:11px;color:var(--muted);
+    letter-spacing:.1em;
+  }
+  .svc.feature{
+    grid-column:span 8;
+    background:var(--navy);color:var(--paper);
+    padding:0;min-height:340px;
+    display:grid;grid-template-columns:1fr 1fr;align-items:stretch;
+  }
+  .svc.feature .feat-text{padding:38px;display:flex;flex-direction:column;justify-content:flex-end;gap:10px}
+  .svc.feature .feat-text h3{color:var(--gold-bright);font-size:30px}
+  .svc.feature .feat-text p{color:#C9C2AF;font-size:15px;max-width:340px}
+  .svc.feature .feat-img{position:relative;overflow:hidden}
+  .svc.feature .feat-img img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+  .svc.feature .feat-tag{
+    position:absolute;top:22px;right:22px;
+    background:rgba(11,30,63,.85);color:var(--gold-bright);
+    backdrop-filter:blur(8px);
+    font-family:'JetBrains Mono',monospace;font-size:10px;letter-spacing:.14em;text-transform:uppercase;
+    padding:6px 10px;border-radius:6px;
+  }
+  @media (max-width:980px){
+    .svc{grid-column:span 6}
+    .svc.feature{grid-column:span 12;grid-template-columns:1fr;min-height:auto}
+    .svc.feature .feat-img{height:240px;position:relative}
+  }
+  @media (max-width:560px){.svc{grid-column:span 12}}
+
+  /* ─── Why us ─── */
+  #why{background:var(--paper-2);position:relative}
+  #why::before{
+    content:"";position:absolute;inset:0;
+    background-image:radial-gradient(rgba(11,30,63,.06) 1px,transparent 1px);
+    background-size:24px 24px;
+    mask-image:linear-gradient(180deg,transparent,black 30%,black 70%,transparent);
+    -webkit-mask-image:linear-gradient(180deg,transparent,black 30%,black 70%,transparent);
+  }
+  #why .wrap{position:relative}
+  .why-grid{display:grid;grid-template-columns:1fr 1fr;gap:80px;align-items:center}
+  @media (max-width:980px){.why-grid{grid-template-columns:1fr;gap:50px}}
+
+  .badges{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:36px}
+  .badge{
+    background:var(--paper);border:1px solid var(--line);
+    border-radius:14px;padding:18px 20px;
+    display:flex;gap:14px;align-items:flex-start;
+    transition:transform .25s,border-color .25s;
+  }
+  .badge:hover{transform:translateY(-2px);border-color:var(--gold)}
+  .badge-ico{
+    width:36px;height:36px;border-radius:10px;
+    background:var(--navy);color:var(--gold-bright);
+    display:grid;place-items:center;flex-shrink:0;
+  }
+  .badge-ico svg{width:18px;height:18px;stroke-width:1.6}
+  .badge h4{font-family:'Fraunces',serif;font-weight:600;font-size:15px;margin-bottom:2px}
+  .badge p{font-size:12.5px;color:var(--muted);line-height:1.4}
+
+  .why-features{display:flex;flex-direction:column;gap:6px;margin-top:36px}
+  .feat-row{display:flex;gap:18px;padding:22px 0;border-top:1px solid var(--line)}
+  .feat-row:last-child{border-bottom:1px solid var(--line)}
+  .feat-num{font-family:'JetBrains Mono',monospace;font-size:12px;color:var(--gold-deep);letter-spacing:.1em;width:36px;flex-shrink:0;padding-top:4px}
+  .feat-row h4{font-family:'Fraunces',serif;font-weight:600;font-size:20px;margin-bottom:6px}
+  .feat-row p{color:var(--muted);font-size:14.5px}
+
+  /* ─── Reviews ─── */
+  #reviews{background:var(--ink);color:var(--paper);overflow:hidden}
+  #reviews .sec-head h2 em{color:var(--gold-bright)}
+  #reviews .sec-head .lead{color:#A9A28C}
+  .rev-meta{display:flex;align-items:center;gap:18px;margin-bottom:20px}
+  .rev-stars{color:var(--gold-bright);font-size:18px;letter-spacing:3px}
+  .rev-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+  @media (max-width:980px){.rev-grid{grid-template-columns:1fr}}
+  .rev{
+    background:rgba(255,255,255,.04);
+    border:1px solid rgba(255,255,255,.08);
+    border-radius:18px;padding:32px;
+    display:flex;flex-direction:column;gap:20px;
+    transition:transform .3s,border-color .3s,background .3s;
+    position:relative;
+  }
+  .rev:hover{transform:translateY(-4px);border-color:rgba(212,162,76,.4);background:rgba(255,255,255,.06)}
+  .rev .quote-mark{
+    position:absolute;top:18px;right:24px;
+    font-family:'Fraunces',serif;font-size:80px;line-height:1;color:rgba(212,162,76,.18);
+    font-style:italic;
+  }
+  .rev .stars{color:var(--gold-bright);font-size:14px;letter-spacing:2px}
+  .rev p{font-family:'Fraunces',serif;font-size:17px;line-height:1.45;color:#E9E4D6;font-weight:400}
+  .rev-foot{display:flex;align-items:center;gap:14px;margin-top:auto;padding-top:18px;border-top:1px solid rgba(255,255,255,.08)}
+  .rev-avatar{
+    width:42px;height:42px;border-radius:999px;
+    background:var(--navy-2);color:var(--gold-bright);
+    display:grid;place-items:center;font-family:'Fraunces',serif;font-weight:600;font-size:18px;
+    flex-shrink:0;
+  }
+  .rev-name{font-weight:600;font-size:14px}
+  .rev-tag{font-family:'JetBrains Mono',monospace;font-size:10.5px;color:#A9A28C;letter-spacing:.08em;text-transform:uppercase;margin-top:2px}
+
+  .reviews-summary{
+    margin-top:50px;padding:24px 32px;border-radius:14px;
+    background:var(--gold);color:var(--ink);
+    display:flex;justify-content:space-between;align-items:center;gap:24px;flex-wrap:wrap;
+  }
+  .reviews-summary .left{display:flex;align-items:center;gap:18px}
+  .reviews-summary .stars-big{font-size:24px;color:var(--ink);letter-spacing:3px}
+  .reviews-summary strong{font-family:'Fraunces',serif;font-size:22px;font-weight:600}
+  .reviews-summary a{font-weight:600;font-size:14px;text-decoration:underline;text-underline-offset:4px}
+
+  /* ─── About ─── */
+  #about{background:var(--paper)}
+  .about-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:70px;align-items:center}
+  @media (max-width:980px){.about-grid{grid-template-columns:1fr;gap:40px}}
+
+  .about-portrait{
+    position:relative;border-radius:24px;overflow:hidden;
+    background:var(--navy);
+    aspect-ratio:4/5;
+    box-shadow:0 40px 80px -40px rgba(11,30,63,.4);
+  }
+  .about-portrait img{width:100%;height:100%;object-fit:cover;opacity:.92}
+  .about-portrait::after{
+    content:"";position:absolute;inset:0;
+    background:linear-gradient(180deg,transparent 50%,rgba(11,30,63,.5));
+  }
+  .portrait-tag{
+    position:absolute;bottom:24px;left:24px;right:24px;
+    color:var(--paper);z-index:2;
+  }
+  .portrait-tag .nm{font-family:'Fraunces',serif;font-size:24px;font-weight:600}
+  .portrait-tag .tt{font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--gold-bright);margin-top:4px}
+
+  .about-text h2{font-size:clamp(36px,4.4vw,56px);margin-bottom:24px}
+  .about-text h2 em{font-style:italic;font-weight:400;color:var(--gold-deep);font-variation-settings:"opsz" 144,"SOFT" 100}
+  .about-text p{font-size:16.5px;color:#3A4254;margin-bottom:18px;line-height:1.65}
+  .about-text p:first-of-type::first-letter{
+    font-family:'Fraunces',serif;font-size:64px;font-weight:600;
+    float:left;line-height:.85;padding:6px 12px 0 0;color:var(--navy);
+  }
+  .about-meta{
+    display:grid;grid-template-columns:repeat(3,1fr);gap:18px;
+    margin-top:32px;padding-top:32px;border-top:1px solid var(--line);
+  }
+  .about-meta .m{}
+  .about-meta .m strong{font-family:'Fraunces',serif;font-size:30px;font-weight:600;display:block;color:var(--navy);line-height:1}
+  .about-meta .m span{font-family:'JetBrains Mono',monospace;font-size:10.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin-top:8px;display:block}
+
+  /* ─── Contact ─── */
+  #contact{background:var(--navy);color:var(--paper)}
+  .contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:60px}
+  @media (max-width:980px){.contact-grid{grid-template-columns:1fr;gap:40px}}
+  #contact h2{font-size:clamp(36px,4.6vw,60px);color:var(--paper);margin-bottom:18px}
+  #contact h2 em{font-style:italic;font-weight:400;color:var(--gold-bright);font-variation-settings:"opsz" 144,"SOFT" 100}
+  #contact .lead{color:#C9C2AF;font-size:17px;max-width:480px;margin-bottom:36px}
+
+  .info-row{display:flex;gap:16px;padding:20px 0;border-top:1px solid rgba(255,255,255,.1)}
+  .info-row:last-child{border-bottom:1px solid rgba(255,255,255,.1)}
+  .info-ico{
+    width:38px;height:38px;border-radius:10px;
+    background:rgba(212,162,76,.14);color:var(--gold-bright);
+    display:grid;place-items:center;flex-shrink:0;
+  }
+  .info-ico svg{width:18px;height:18px;stroke-width:1.6}
+  .info-row .lbl{font-family:'JetBrains Mono',monospace;font-size:10.5px;letter-spacing:.16em;text-transform:uppercase;color:#A9A28C;margin-bottom:4px}
+  .info-row .val{font-size:16px;color:var(--paper);font-weight:500}
+  .info-row a.val{transition:color .2s}
+  .info-row a.val:hover{color:var(--gold-bright)}
+
+  .hours{margin-top:30px;background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.1);border-radius:14px;padding:6px 22px}
+  .hours .row{display:flex;justify-content:space-between;padding:14px 0;border-bottom:1px dashed rgba(255,255,255,.08);font-size:14px}
+  .hours .row:last-child{border-bottom:0}
+  .hours .row.now{color:var(--gold-bright);font-weight:600}
+  .hours .day{font-family:'JetBrains Mono',monospace;letter-spacing:.06em;text-transform:uppercase;font-size:12.5px}
+
+  /* Contact form */
+  .form-card{
+    background:var(--paper);color:var(--ink);
+    border-radius:24px;padding:36px;
+    box-shadow:0 40px 80px -30px rgba(0,0,0,.5);
+  }
+  .form-card h3{font-family:'Fraunces',serif;font-size:28px;margin-bottom:6px}
+  .form-card .sub{color:var(--muted);font-size:14px;margin-bottom:24px}
+  .form-row{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-bottom:14px}
+  .form-row.solo{grid-template-columns:1fr}
+  .field label{display:block;font-family:'JetBrains Mono',monospace;font-size:10px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);margin-bottom:6px}
+  .field input,.field select,.field textarea{
+    width:100%;padding:12px 14px;border-radius:10px;
+    border:1.5px solid var(--line);background:#fff;
+    font:inherit;font-size:14.5px;color:var(--ink);
+    transition:border-color .2s,box-shadow .2s;
+  }
+  .field input:focus,.field select:focus,.field textarea:focus{
+    outline:0;border-color:var(--gold);
+    box-shadow:0 0 0 4px rgba(212,162,76,.18);
+  }
+  .field textarea{resize:vertical;min-height:90px;font-family:inherit}
+  .field.err input,.field.err select,.field.err textarea{border-color:#C44;box-shadow:0 0 0 4px rgba(204,68,68,.12)}
+  .field .errmsg{color:#C44;font-size:11.5px;margin-top:4px;font-family:'JetBrains Mono',monospace}
+
+  .chips{display:flex;gap:8px;flex-wrap:wrap;margin-top:6px}
+  .chip{
+    padding:8px 12px;border-radius:999px;border:1.5px solid var(--line);
+    font-size:12.5px;font-weight:500;cursor:pointer;
+    background:#fff;transition:all .15s;user-select:none;
+  }
+  .chip:hover{border-color:var(--gold)}
+  .chip.on{background:var(--navy);color:var(--paper);border-color:var(--navy)}
+
+  .submit-row{display:flex;justify-content:space-between;align-items:center;gap:14px;margin-top:24px;flex-wrap:wrap}
+  .submit-row .fine{font-size:11.5px;color:var(--muted);max-width:240px;line-height:1.4}
+
+  .form-success{
+    text-align:center;padding:30px 10px;
+  }
+  .form-success .check{
+    width:64px;height:64px;border-radius:999px;background:var(--green);color:#fff;
+    display:grid;place-items:center;margin:0 auto 18px;
+  }
+  .form-success h3{font-family:'Fraunces',serif;font-size:26px;margin-bottom:8px}
+  .form-success p{color:var(--muted);font-size:14.5px;margin-bottom:22px}
+
+  /* ─── Footer ─── */
+  footer{background:var(--ink);color:#A9A28C;padding:60px 0 30px}
+  .foot-grid{display:grid;grid-template-columns:1.3fr .9fr .9fr 1fr;gap:40px;margin-bottom:40px}
+  @media (max-width:880px){.foot-grid{grid-template-columns:1fr 1fr;gap:30px}}
+  @media (max-width:520px){.foot-grid{grid-template-columns:1fr}}
+  .foot h5{color:var(--paper);font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.16em;text-transform:uppercase;margin-bottom:18px}
+  .foot ul{list-style:none}
+  .foot li{margin-bottom:10px;font-size:14px}
+  .foot a:hover{color:var(--gold-bright)}
+  .foot .brand-name{color:var(--paper)}
+  .foot-bot{
+    border-top:1px solid rgba(255,255,255,.08);
+    padding-top:24px;display:flex;justify-content:space-between;align-items:center;gap:14px;flex-wrap:wrap;
+    font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.12em;text-transform:uppercase;
+  }
+  .foot-bot .tag{color:var(--gold-bright)}
+
+  .social{display:flex;gap:10px;margin-top:14px}
+  .social a{
+    width:36px;height:36px;border-radius:10px;
+    background:rgba(255,255,255,.06);
+    display:grid;place-items:center;
+    transition:background .2s,color .2s;
+  }
+  .social a:hover{background:var(--gold);color:var(--ink)}
+  .social svg{width:16px;height:16px}
+
+  /* ─── Reveal ─── */
+  .reveal{opacity:0;transform:translateY(28px);transition:opacity .8s ease,transform .8s ease}
+  .reveal.in{opacity:1;transform:none}
+  .reveal.d1{transition-delay:.08s}
+  .reveal.d2{transition-delay:.16s}
+  .reveal.d3{transition-delay:.24s}
+  .reveal.d4{transition-delay:.32s}
+
+  /* utility */
+  .cta-fab{
+    position:fixed;bottom:24px;right:24px;z-index:60;
+    background:var(--gold);color:var(--ink);
+    padding:14px 18px;border-radius:999px;
+    font-weight:700;font-size:14px;
+    display:flex;align-items:center;gap:8px;
+    box-shadow:0 16px 40px -10px rgba(0,0,0,.4);
+    transition:transform .2s;
+  }
+  .cta-fab:hover{transform:translateY(-2px)}
+  .cta-fab svg{width:16px;height:16px}
+  @media (min-width:880px){.cta-fab{display:none}}
+
+  ::selection{background:var(--gold);color:var(--ink)}
+</style>
+</head>
+<body>
+
+<!-- ─── Utility bar ─── -->
+<div class="util">
+  <div class="wrap util-inner">
+    <div class="util-left">
+      <span><span class="pip"></span> Open today · 8:00 AM – 5:00 PM</span>
+    </div>
+    <div class="util-right">
+      <span>📞 (520) 406-1148</span>
+      <span>📍 5310 E 26th St, Tucson AZ</span>
+      <span>★ 5.0 (16 Google reviews)</span>
+    </div>
+  </div>
+</div>
+
+<!-- ─── Nav ─── -->
+<nav class="top">
+  <div class="wrap nav-inner">
+    <a class="brand" href="#top">
+      <div class="brand-mark">C</div>
+      <div class="brand-name">Complete Property Cleaners<small>Tucson, AZ · Est. 2013</small></div>
+    </a>
+    <div class="nav-links">
+      <a href="#services">Services</a>
+      <a href="#why">Why Us</a>
+      <a href="#reviews">Reviews</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </div>
+    <a class="nav-cta" href="tel:+15204061148">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+      (520) 406-1148
+    </a>
+  </div>
+</nav>
+
+<!-- ─── HERO ─── -->
+<header class="hero" id="top">
+  <div class="wrap hero-grid">
+    <div>
+      <div class="eyebrow hero-eyebrow reveal"><span class="dot"></span>Women-owned · Tucson, AZ · Est. 2013</div>
+      <h1 class="display reveal d1">Tucson's most<br/>trusted property<br/><em>cleaners.</em></h1>
+      <p class="hero-sub reveal d2">From Airbnb turnovers to post-construction, junk hauling to deep cleans — Sueann and the Complete Property Cleaners crew show up early, work hard, and leave it spotless. 5-star rated. Reasonable pricing. No shortcuts.</p>
+      <div class="hero-ctas reveal d3">
+        <a class="btn btn-primary" href="tel:+15204061148">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+          Call Now
+        </a>
+        <a class="btn btn-ghost" href="#contact">
+          Get a Free Quote
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+        </a>
+      </div>
+      <div class="hero-stats reveal d4">
+        <div class="stat"><div class="num"><span>5.0</span>★</div><div class="lbl">Google rating</div></div>
+        <div class="stat"><div class="num">13<span>+</span></div><div class="lbl">Years serving Tucson</div></div>
+        <div class="stat"><div class="num">10</div><div class="lbl">Specialty services</div></div>
+      </div>
+    </div>
+
+    <div class="hero-photo reveal d2">
+      <div class="hp-card hp-1"><img src="images/commercial-floor.jpg" alt="Commercial floor cleaning" /></div>
+      <div class="hp-card hp-2"><img src="images/yard-cleanup.jpg" alt="Yard and exterior cleanup" /></div>
+      <div class="hp-card hp-3">
+        <div class="stars">★★★★★</div>
+        <div class="review">"They went above and beyond my expectations. The house was immaculate."</div>
+        <div class="who">— Judy F. · Airbnb owner</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="hero-tape">
+    <div class="tape-track">
+      <span><span class="star">Residential cleaning</span><span class="star">Airbnb turnovers</span><span class="star">Junk removal</span><span class="star">Post-construction</span><span class="star">Move-in / move-out</span><span class="star">Yard cleanup</span><span class="star">Garage cleanouts</span><span class="star">Deep cleans</span></span>
+      <span><span class="star">Residential cleaning</span><span class="star">Airbnb turnovers</span><span class="star">Junk removal</span><span class="star">Post-construction</span><span class="star">Move-in / move-out</span><span class="star">Yard cleanup</span><span class="star">Garage cleanouts</span><span class="star">Deep cleans</span></span>
+    </div>
+  </div>
+</header>
+
+<!-- ─── Services ─── -->
+<section id="services">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div>
+        <div class="eyebrow"><span class="dot"></span>What we do</div>
+        <h2 class="display" style="margin-top:14px">Ten services.<br/>One <em>reliable</em> crew.</h2>
+      </div>
+      <p class="lead">Whether it's a one-time deep clean, a weekly turnover, or hauling away years of accumulated stuff — we handle the whole job, start to finish.</p>
+    </div>
+
+    <div class="svc-grid">
+      <div class="svc reveal">
+        <span class="num">01</span>
+        <div>
+          <div class="svc-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M3 12l9-9 9 9M5 10v10h14V10"/></svg></div>
+          <h3>Residential Cleaning</h3>
+          <p>Recurring or one-time house cleans tailored to how you actually live.</p>
+        </div>
+      </div>
+
+      <div class="svc reveal d1">
+        <span class="num">02</span>
+        <div>
+          <div class="svc-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><rect x="3" y="6" width="18" height="14" rx="1"/><path d="M3 10h18M8 6V4M16 6V4"/></svg></div>
+          <h3>Airbnb Turnovers</h3>
+          <p>Same-day turnarounds with a punch-list every host needs between guests.</p>
+        </div>
+      </div>
+
+      <div class="svc reveal d2">
+        <span class="num">03</span>
+        <div>
+          <div class="svc-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M12 2v6M8 6h8M5 22V10h14v12M9 22v-6h6v6"/></svg></div>
+          <h3>Move-In / Move-Out</h3>
+          <p>Full-property scrub so deposits come back and new owners walk in spotless.</p>
+        </div>
+      </div>
+
+      <div class="svc feature reveal">
+        <div class="feat-img">
+          <span class="feat-tag">Featured · Junk &amp; Hauling</span>
+          <img src="images/hauling-truck.jpg" alt="Hauling truck and dump trailer" />
+        </div>
+        <div class="feat-text">
+          <span class="eyebrow" style="color:#C9C2AF">— Big jobs welcome</span>
+          <h3 class="display">Junk Removal &amp; Hauling</h3>
+          <p>Storage rooms, garages, post-eviction, hoarder-level clutter — we bring the trailer, the muscle, and a no-judgement attitude. Loaded, dumped, swept clean.</p>
+          <a href="#contact" class="btn btn-primary" style="margin-top:18px;align-self:flex-start">Get a haul quote
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+          </a>
+        </div>
+      </div>
+
+      <div class="svc reveal d1">
+        <span class="num">04</span>
+        <div>
+          <div class="svc-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M3 21h18M5 21V8l7-5 7 5v13M9 21v-6h6v6"/></svg></div>
+          <h3>Commercial Cleaning</h3>
+          <p>Offices, retail, vacant build-outs and floor scrubs — keyed entry, after hours.</p>
+        </div>
+      </div>
+
+      <div class="svc reveal d2">
+        <span class="num">05</span>
+        <div>
+          <div class="svc-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><circle cx="12" cy="12" r="9"/><path d="M8 12l3 3 5-6"/></svg></div>
+          <h3>Deep Cleaning</h3>
+          <p>The clean behind the clean. Baseboards, blinds, vents, grout, the works.</p>
+        </div>
+      </div>
+
+      <div class="svc reveal">
+        <span class="num">06</span>
+        <div>
+          <div class="svc-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M3 19h18M6 19V8l6-4 6 4v11M9 19v-6h6v6"/></svg></div>
+          <h3>Post-Construction</h3>
+          <p>Drywall dust, paint splatter, sticker residue — we make it move-in ready.</p>
+        </div>
+      </div>
+
+      <div class="svc reveal d1">
+        <span class="num">07</span>
+        <div>
+          <div class="svc-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M12 2v20M5 9c0-3 3-5 7-5M19 9c0-3-3-5-7-5M5 9c0 3 3 6 7 6M19 9c0 3-3 6-7 6"/></svg></div>
+          <h3>Yard &amp; Exterior</h3>
+          <p>Brush, debris, tree limbs, dead landscaping — cleared and hauled.</p>
+        </div>
+      </div>
+
+      <div class="svc reveal d2">
+        <span class="num">08</span>
+        <div>
+          <div class="svc-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18M9 3v18"/></svg></div>
+          <h3>Storage &amp; Garage</h3>
+          <p>Decades of stuff sorted, hauled, organized — barely-walkable to walk-in ready.</p>
+        </div>
+      </div>
+
+      <div class="svc reveal">
+        <span class="num">09</span>
+        <div>
+          <div class="svc-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M3 6h18M3 12h18M3 18h12"/></svg></div>
+          <h3>Organization</h3>
+          <p>Decluttering and systems that actually stick after we leave.</p>
+        </div>
+      </div>
+
+      <div class="svc reveal d1">
+        <span class="num">10</span>
+        <div>
+          <div class="svc-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M5 5l2 2M17 17l2 2M5 19l2-2M17 7l2-2"/></svg></div>
+          <h3>Custom Jobs</h3>
+          <p>Got something weird? Call. If we can't do it, we know who can.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ─── Why us ─── -->
+<section id="why">
+  <div class="wrap">
+    <div class="why-grid">
+      <div class="reveal">
+        <div class="eyebrow"><span class="dot"></span>Why choose us</div>
+        <h2 class="display" style="margin-top:14px;font-size:clamp(36px,4.6vw,58px)">Personal service.<br/><em>Professional results.</em></h2>
+        <p style="color:var(--muted);font-size:16px;margin-top:18px;max-width:480px">Sueann started Complete Property Cleaners in 2013 with a simple idea: show up when you say you will, do the work properly, charge a fair price. Thirteen years later, that's still the whole playbook.</p>
+
+        <div class="badges">
+          <div class="badge"><div class="badge-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><polygon points="12 2 15 9 22 9 17 14 19 21 12 17 5 21 7 14 2 9 9 9"/></svg></div><div><h4>5.0 Google Rating</h4><p>16 verified reviews</p></div></div>
+          <div class="badge"><div class="badge-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 4-7 8-7s8 3 8 7"/></svg></div><div><h4>Women-Owned</h4><p>Founded &amp; led by Sueann</p></div></div>
+          <div class="badge"><div class="badge-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M12 21s-7-4.5-7-11a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 6.5-7 11-7 11z"/></svg></div><div><h4>LGBTQ+ Friendly</h4><p>Welcoming, judgement-free</p></div></div>
+          <div class="badge"><div class="badge-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><circle cx="12" cy="10" r="3"/><path d="M12 22s-7-7.5-7-12a7 7 0 0 1 14 0c0 4.5-7 12-7 12z"/></svg></div><div><h4>Tucson Local</h4><p>Serving the metro since '13</p></div></div>
+        </div>
+      </div>
+
+      <div class="reveal d1">
+        <div class="eyebrow"><span class="dot"></span>How we work</div>
+        <div class="why-features">
+          <div class="feat-row"><span class="feat-num">01.</span><div><h4>Sueann is on the job.</h4><p>You won't get bounced to a call center or a no-show subcontractor. The owner shows up, sets the standard, and stays until it's right.</p></div></div>
+          <div class="feat-row"><span class="feat-num">02.</span><div><h4>Reasonable, transparent pricing.</h4><p>Quotes are flat or hourly — never a moving target. Most jobs land between $150 and $400. Big hauls quoted in person.</p></div></div>
+          <div class="feat-row"><span class="feat-num">03.</span><div><h4>Punctual, professional, friendly.</h4><p>Reviews say it best. We arrive on time, in uniform, with our own supplies. We treat your home like it's ours.</p></div></div>
+          <div class="feat-row"><span class="feat-num">04.</span><div><h4>One call, the whole job.</h4><p>Cleaning, hauling, organizing, yard — under one roof. No coordinating three vendors for one mess.</p></div></div>
+        </div>
+        <a class="btn btn-dark" href="https://www.facebook.com/CompletePropertyCleanersRecycling/" target="_blank" rel="noopener" style="margin-top:30px">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M22 12a10 10 0 1 0-11.6 9.9v-7H8v-2.9h2.4V9.4c0-2.4 1.4-3.7 3.6-3.7 1 0 2.1.2 2.1.2v2.3h-1.2c-1.2 0-1.5.7-1.5 1.5v1.8h2.6l-.4 2.9h-2.2v7A10 10 0 0 0 22 12z"/></svg>
+          See our work on Facebook
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ─── Reviews ─── -->
+<section id="reviews">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div>
+        <div class="eyebrow" style="color:#A9A28C"><span class="dot"></span>Word of mouth</div>
+        <h2 class="display" style="margin-top:14px">What Tucson<br/>is <em>saying.</em></h2>
+      </div>
+      <p class="lead">Real reviews, pulled straight from Google. Every single one is five stars — we'd love to add yours.</p>
+    </div>
+
+    <div class="rev-grid">
+      <div class="rev reveal">
+        <div class="quote-mark">"</div>
+        <div class="rev-meta"><div class="stars">★★★★★</div><span style="font-family:'JetBrains Mono',monospace;font-size:10px;color:#A9A28C;letter-spacing:.12em;text-transform:uppercase">Airbnb · $150–$200</span></div>
+        <p>"I hired Complete Property Cleaners, LLC to clean my Air BNB. Staff was punctual, professional, and friendly. They completed a thorough cleaning of the home in order to prepare for occupants. They went above and beyond my expectations. The house was immaculate when completed. Price for services are reasonable. Definitely plan on utilizing their services again!"</p>
+        <div class="rev-foot">
+          <div class="rev-avatar">J</div>
+          <div><div class="rev-name">Judy Flores</div><div class="rev-tag">Google Review</div></div>
+        </div>
+      </div>
+
+      <div class="rev reveal d1">
+        <div class="quote-mark">"</div>
+        <div class="rev-meta"><div class="stars">★★★★★</div><span style="font-family:'JetBrains Mono',monospace;font-size:10px;color:#A9A28C;letter-spacing:.12em;text-transform:uppercase">Storage cleanout</span></div>
+        <p>"I called complete property cleaners to come to my home and clean out our Arizona/storage room. They did such a wonderful job. I could barely get from one side of the room to the other. When they finished I was so amazed — they not only cleaned it and got all the trash out, they organized it too. I'm so happy I called them. Thank you Sueann!"</p>
+        <div class="rev-foot">
+          <div class="rev-avatar">L</div>
+          <div><div class="rev-name">Lisa Fredette</div><div class="rev-tag">Local Guide</div></div>
+        </div>
+      </div>
+
+      <div class="rev reveal d2">
+        <div class="quote-mark">"</div>
+        <div class="rev-meta"><div class="stars">★★★★★</div><span style="font-family:'JetBrains Mono',monospace;font-size:10px;color:#A9A28C;letter-spacing:.12em;text-transform:uppercase">Move-out clean</span></div>
+        <p>"We recently hired Sueann to clean our house before our move, and we couldn't be more pleased with the results. She did an outstanding job, leaving every corner of the house ready for the new occupants. The attention to detail was impressive, and her professionalism and efficiency made the whole process stress-free. We highly recommend Complete Property Cleaners for anyone in need of a thorough and reliable cleaning service!"</p>
+        <div class="rev-foot">
+          <div class="rev-avatar">K</div>
+          <div><div class="rev-name">Kristen McGovern</div><div class="rev-tag">Google Review</div></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="reviews-summary reveal">
+      <div class="left">
+        <div class="stars-big">★★★★★</div>
+        <div><strong>5.0 average</strong> &nbsp;·&nbsp; 16 Google reviews &nbsp;·&nbsp; 100% five-star</div>
+      </div>
+      <a href="https://www.google.com/maps/place/COMPLETE+PROPERTY+CLEANERS+LLC/" target="_blank" rel="noopener">Read all reviews on Google →</a>
+    </div>
+  </div>
+</section>
+
+<!-- ─── About ─── -->
+<section id="about">
+  <div class="wrap">
+    <div class="about-grid">
+      <div class="about-portrait reveal">
+        <img src="images/exterior-cleanup.jpg" alt="Sueann's exterior cleanup work in Tucson" />
+        <div class="portrait-tag">
+          <div class="tt">— Founder &amp; Owner</div>
+          <div class="nm">Sueann</div>
+        </div>
+      </div>
+      <div class="about-text reveal d1">
+        <div class="eyebrow"><span class="dot"></span>Our story</div>
+        <h2 class="display" style="margin-top:14px">A Tucson business built on <em>showing up.</em></h2>
+        <p>Sueann founded Complete Property Cleaners in 2013 with a pickup truck, a vacuum, and a belief that property work should feel personal — not transactional. Today the crew handles everything from weekly Airbnb turnovers in Sam Hughes to post-eviction haul-outs on the south side, but Sueann is still on most jobs herself.</p>
+        <p>We're proud to be a women-owned, LGBTQ+ friendly business. Tucson is where we live, where our kids go to school, and where our crew grew up. When you hire us, you're hiring neighbors — and that means we don't take shortcuts when nobody's looking.</p>
+
+        <div class="about-meta">
+          <div class="m"><strong>2013</strong><span>Founded</span></div>
+          <div class="m"><strong>10+</strong><span>Services offered</span></div>
+          <div class="m"><strong>5.0★</strong><span>Across 16 reviews</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ─── Contact ─── -->
+<section id="contact">
+  <div class="wrap">
+    <div class="contact-grid">
+      <div class="reveal">
+        <div class="eyebrow" style="color:#A9A28C"><span class="dot"></span>Get in touch</div>
+        <h2 class="display" style="margin-top:14px">Free quote.<br/>Same-day <em>callback.</em></h2>
+        <p class="lead">Tell us what you need cleaned, hauled, or organized — we'll get back within a few hours, usually less. Big jobs welcome.</p>
+
+        <div class="info-row">
+          <div class="info-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg></div>
+          <div><div class="lbl">Phone — fastest</div><a class="val" href="tel:+15204061148">(520) 406-1148</a></div>
+        </div>
+        <div class="info-row">
+          <div class="info-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><circle cx="12" cy="10" r="3"/><path d="M12 22s-7-7.5-7-12a7 7 0 0 1 14 0c0 4.5-7 12-7 12z"/></svg></div>
+          <div><div class="lbl">Office</div><a class="val" href="https://www.google.com/maps/place/COMPLETE+PROPERTY+CLEANERS+LLC/" target="_blank" rel="noopener">5310 E 26th St, Tucson, AZ 85711</a></div>
+        </div>
+        <div class="info-row">
+          <div class="info-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M22 12a10 10 0 1 0-11.6 9.9v-7H8v-2.9h2.4V9.4c0-2.4 1.4-3.7 3.6-3.7 1 0 2.1.2 2.1.2v2.3h-1.2c-1.2 0-1.5.7-1.5 1.5v1.8h2.6l-.4 2.9h-2.2v7A10 10 0 0 0 22 12z"/></svg></div>
+          <div><div class="lbl">Facebook</div><a class="val" href="https://www.facebook.com/CompletePropertyCleanersRecycling/" target="_blank" rel="noopener">@CompletePropertyCleanersRecycling</a></div>
+        </div>
+
+        <div class="hours" id="hours">
+          <div class="row" data-day="1"><span class="day">Monday</span><span>8 AM – 5 PM</span></div>
+          <div class="row" data-day="2"><span class="day">Tuesday</span><span>8 AM – 5 PM</span></div>
+          <div class="row" data-day="3"><span class="day">Wednesday</span><span>8 AM – 5 PM</span></div>
+          <div class="row" data-day="4"><span class="day">Thursday</span><span>8 AM – 5 PM</span></div>
+          <div class="row" data-day="5"><span class="day">Friday</span><span>8 AM – 5 PM</span></div>
+          <div class="row" data-day="6"><span class="day">Saturday</span><span>9 AM – 5 PM</span></div>
+          <div class="row" data-day="0"><span class="day">Sunday</span><span>10 AM – 5 PM</span></div>
+        </div>
+      </div>
+
+      <div class="reveal d1">
+        <div class="form-card" id="form-card">
+          <h3>Request a free quote</h3>
+          <p class="sub">No obligation. We'll text or call back fast.</p>
+          <form id="quoteForm" novalidate>
+            <div class="form-row">
+              <div class="field"><label for="f-name">Your name</label><input id="f-name" name="name" type="text" placeholder="Jane Doe" /></div>
+              <div class="field"><label for="f-phone">Phone</label><input id="f-phone" name="phone" type="tel" placeholder="(520) 555-0123" /></div>
+            </div>
+            <div class="form-row solo">
+              <div class="field"><label for="f-email">Email <span style="text-transform:none;letter-spacing:0;color:#aaa">(optional)</span></label><input id="f-email" name="email" type="email" placeholder="jane@example.com" /></div>
+            </div>
+            <div class="form-row solo">
+              <div class="field">
+                <label>What do you need? <span style="text-transform:none;letter-spacing:0;color:#aaa">(pick any)</span></label>
+                <div class="chips" id="chips">
+                  <span class="chip" data-v="Residential">Residential</span>
+                  <span class="chip" data-v="Airbnb">Airbnb turnover</span>
+                  <span class="chip" data-v="Move">Move-in/out</span>
+                  <span class="chip" data-v="Deep">Deep clean</span>
+                  <span class="chip" data-v="Junk">Junk/hauling</span>
+                  <span class="chip" data-v="Yard">Yard</span>
+                  <span class="chip" data-v="Post">Post-construction</span>
+                  <span class="chip" data-v="Commercial">Commercial</span>
+                </div>
+              </div>
+            </div>
+            <div class="form-row solo">
+              <div class="field"><label for="f-msg">Tell us about the job</label><textarea id="f-msg" name="message" placeholder="3-bed Airbnb on the east side, between guests Tuesdays..."></textarea></div>
+            </div>
+            <div class="submit-row">
+              <p class="fine">By submitting, you agree we may text or call you about your request.</p>
+              <button type="submit" class="btn btn-dark" id="submitBtn">
+                Send request
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+              </button>
+            </div>
+          </form>
+
+          <div class="form-success" id="formSuccess" style="display:none">
+            <div class="check"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" width="28" height="28"><path d="M5 12l5 5 9-11"/></svg></div>
+            <h3>Thanks — we got it.</h3>
+            <p>Sueann or someone on the crew will be in touch within a few hours. For anything urgent, just give us a call.</p>
+            <a class="btn btn-primary" href="tel:+15204061148"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>Call (520) 406-1148</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ─── Footer ─── -->
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot">
+        <div class="brand" style="margin-bottom:14px">
+          <div class="brand-mark">C</div>
+          <div class="brand-name" style="color:var(--paper)">Complete Property Cleaners<small>Tucson, AZ · Est. 2013</small></div>
+        </div>
+        <p style="font-size:13.5px;line-height:1.55;max-width:300px">Women-owned property cleaning, junk removal, and organization — proudly serving Tucson and surrounding areas since 2013.</p>
+        <div class="social">
+          <a href="https://www.facebook.com/CompletePropertyCleanersRecycling/" target="_blank" rel="noopener" aria-label="Facebook"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M22 12a10 10 0 1 0-11.6 9.9v-7H8v-2.9h2.4V9.4c0-2.4 1.4-3.7 3.6-3.7 1 0 2.1.2 2.1.2v2.3h-1.2c-1.2 0-1.5.7-1.5 1.5v1.8h2.6l-.4 2.9h-2.2v7A10 10 0 0 0 22 12z"/></svg></a>
+          <a href="https://www.google.com/maps/place/COMPLETE+PROPERTY+CLEANERS+LLC/" target="_blank" rel="noopener" aria-label="Google Maps"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="10" r="3"/><path d="M12 22s-7-7.5-7-12a7 7 0 0 1 14 0c0 4.5-7 12-7 12z"/></svg></a>
+          <a href="tel:+15204061148" aria-label="Phone"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg></a>
+        </div>
+      </div>
+      <div class="foot">
+        <h5>Services</h5>
+        <ul>
+          <li><a href="#services">Residential</a></li>
+          <li><a href="#services">Airbnb turnovers</a></li>
+          <li><a href="#services">Junk &amp; hauling</a></li>
+          <li><a href="#services">Move-in / out</a></li>
+          <li><a href="#services">Post-construction</a></li>
+        </ul>
+      </div>
+      <div class="foot">
+        <h5>Company</h5>
+        <ul>
+          <li><a href="#about">About Sueann</a></li>
+          <li><a href="#why">Why us</a></li>
+          <li><a href="#reviews">Reviews</a></li>
+          <li><a href="#contact">Get a quote</a></li>
+        </ul>
+      </div>
+      <div class="foot">
+        <h5>Contact</h5>
+        <ul>
+          <li><a href="tel:+15204061148">(520) 406-1148</a></li>
+          <li><a href="https://www.google.com/maps/place/COMPLETE+PROPERTY+CLEANERS+LLC/" target="_blank" rel="noopener">5310 E 26th St<br/>Tucson, AZ 85711</a></li>
+          <li>Mon–Fri 8a–5p</li>
+          <li>Sat 9a–5p · Sun 10a–5p</li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bot">
+      <div>© 2026 Complete Property Cleaners LLC · All rights reserved</div>
+      <div class="tag">Est. 2013 · Women-Owned · Tucson, AZ</div>
+    </div>
+  </div>
+</footer>
+
+<a class="cta-fab" href="tel:+15204061148">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+  Call now
+</a>
+
+<script>
+  // Reveal on scroll
+  const io = new IntersectionObserver((entries)=>{
+    entries.forEach(e=>{ if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target);} });
+  },{rootMargin:'-40px 0px -40px 0px',threshold:0.05});
+  document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+
+  // Highlight today's hours
+  (function(){
+    const today = new Date().getDay();
+    const row = document.querySelector('#hours .row[data-day="'+today+'"]');
+    if(row) row.classList.add('now');
+  })();
+
+  // Service chips
+  const chips = document.querySelectorAll('#chips .chip');
+  chips.forEach(c=>{
+    c.addEventListener('click',()=> c.classList.toggle('on'));
+  });
+
+  // Form
+  const form = document.getElementById('quoteForm');
+  const successEl = document.getElementById('formSuccess');
+  const submitBtn = document.getElementById('submitBtn');
+
+  function setError(field, on, msg){
+    const wrap = field.closest('.field');
+    wrap.classList.toggle('err', !!on);
+    let em = wrap.querySelector('.errmsg');
+    if(on){
+      if(!em){ em=document.createElement('div'); em.className='errmsg'; wrap.appendChild(em);}
+      em.textContent = msg||'';
+    } else if(em){ em.remove(); }
+  }
+
+  form.addEventListener('submit', (e)=>{
+    e.preventDefault();
+    const name = form.querySelector('#f-name');
+    const phone = form.querySelector('#f-phone');
+    const email = form.querySelector('#f-email');
+    let ok = true;
+    if(!name.value.trim()){ setError(name,true,'Please tell us your name'); ok=false; } else setError(name,false);
+    const phoneOk = phone.value.replace(/\D/g,'').length>=10;
+    if(!phoneOk){ setError(phone,true,'10-digit phone, please'); ok=false; } else setError(phone,false);
+    if(email.value && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email.value)){ setError(email,true,'Check that email'); ok=false; } else setError(email,false);
+    if(!ok) return;
+    submitBtn.disabled = true; submitBtn.innerHTML = 'Sending…';
+    setTimeout(()=>{
+      form.style.display='none';
+      successEl.style.display='block';
+      successEl.scrollIntoView({behavior:'smooth',block:'center'});
+    },650);
+  });
+
+  // Phone input formatter
+  const ph = document.getElementById('f-phone');
+  ph.addEventListener('input', ()=>{
+    const d = ph.value.replace(/\D/g,'').slice(0,10);
+    if(d.length<4) ph.value=d;
+    else if(d.length<7) ph.value='('+d.slice(0,3)+') '+d.slice(3);
+    else ph.value='('+d.slice(0,3)+') '+d.slice(3,6)+'-'+d.slice(6);
+  });
+</script>
+
+</body>
+</html>
